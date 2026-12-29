@@ -1,3 +1,5 @@
+Last updated: 2026-12-01
+
 # مكتبة pymupdf للغة APL
 
 PDF والصور. كلمات عربية للغة APL تلف حزمة Python الحقيقية `fitz`.
